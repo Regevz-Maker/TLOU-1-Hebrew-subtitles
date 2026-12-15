@@ -23,6 +23,9 @@ https://www.nexusmods.com/thelastofuspart1/mods/282
 **TLOU - CHINESE LANGUAGE FONTS MOD**
 https://www.nexusmods.com/thelastofuspart1/mods/189
 
+## Inject Command example:
+python inject.py --archive "D:\Games\The Last of Us - Part I\build\pc\main\core_pristine.psarc" --out "D:\Games\The Last of Us - Part I\build\pc\main\core_translated.psarc" --build-dir out  --font "fonts/DINPro-Medium.otf=DINPro-Medium.otf"
+
 ## Example of the translate file:
 
 id
