@@ -1,7 +1,7 @@
 # TLOU-part1 - On-Pc-with-Hebrew-subtiles
 TLOU On Pc with Hebrew subtiles - The Last Of Us In Hebrew 
 
-## Their are 4 actions:
+## There are four steps:
 1) translate to hebrew 64,000 rows , I used Google Sheets and AI 
 2) flip the hebrew , i Used google sheet function (https://github.com/dugi-x/reverse-RTL-chars/)
 3) add fonts for support hebrew (DINPro-Regular.otf, DINPro-Medium.otf)
@@ -9,7 +9,7 @@ TLOU On Pc with Hebrew subtiles - The Last Of Us In Hebrew
 
 ![Hebrew Subtitles on TLOU p1](hebrew_tlou.jpeg)
 
-## I used and enjoy learning from:
+## Credits Amd From What I used and enjoy learning from:
 
 **Mohamed-Moslem-Allouch:The-Last-of-Us-Part-I-Arabic-Mod**
 https://github.com/Mohamed-Moslem-Allouch/The-Last-of-Us-Part-I-Arabic-Mod/
@@ -28,7 +28,7 @@ python inject.py --archive "D:\Games\The Last of Us - Part I\build\pc\main\core.
 
 **when done rename :core_translated.psarc to core.psarc**
 
-## Some Problems Still here:
+## Some problems remain:
 1) the name of the speaker appear on the left
 2) if the text combine from some strings the order it's from the end to the start. (the game not support RTL)
 althou i try a script to patch RTL : https://github.com/Mohamed-Moslem-Allouch/The-Last-of-Us-Part-I-Arabic-Mod/blob/main/tools/assemble_patch.py
