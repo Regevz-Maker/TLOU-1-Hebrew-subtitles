@@ -31,6 +31,7 @@ python inject.py --archive "D:\Games\The Last of Us - Part I\build\pc\main\core.
 ## Some Problems Still here:
 1) the name of the speaker appear on the left
 2) if the text combine from some strings the order it's from the end to the start. (the game not support RTL)
+althou i try a script to patch RTL : https://github.com/Mohamed-Moslem-Allouch/The-Last-of-Us-Part-I-Arabic-Mod/blob/main/tools/assemble_patch.py
 
 
 ## Example of the translate file:
