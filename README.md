@@ -25,10 +25,17 @@ https://www.nexusmods.com/thelastofuspart1/mods/189
 
 ## Example of the translate file:
 
-id	                table	  english	                                                                        flip2
-0x00020925cf5eb4f6	common	Enable a HUD element that displays the current usage of your GPU (in_percent).	ביכר לעפה HUD ב יחכונה שומישה תא גיצמש-GPU ךלש (in_percent)/n
-0x000671fb64f7a8c9	common	The Rabbit	בנראה/n
-0x000bc69fbac13298	common	Upgrade melee weapons faster.	רתוי רהמ הרגת יקשנ גורדש/n
-0x000c5b6fcc82bb56	common	Changing Gore requires a restart of the current checkpoint. Are you sure you want to change the current Gore setting?	תיחכונה תרוקיבה תדוקנ לש שדחמ הלעפה ךירצמ רוג תרדגה יוניש תיחכונה רוגה תרדגה תא תונשל ךנוצרבש חוטב התא םאה/n
-0x000d0e50e238f52a	common	Select a custom scheme to edit	הכירעל תישיא תמאתומ המכס רחב/n
-0x000f11edbb6aad7e	common	Scoped Aiming Sensitivity X	תנווכ םע ןוויכ תושיגר X
+id
+table
+english
+flip2
+
+0x00020925cf5eb4f6
+common
+Enable a HUD element that displays the current usage of your GPU (in_percent).
+ביכר לעפה HUD ב יחכונה שומישה תא גיצמש-GPU ךלש (in_percent)
+
+0x000bc69fbac13298
+common
+Upgrade melee weapons faster.
+רתוי רהמ הרגת יקשנ גורדש
