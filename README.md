@@ -8,7 +8,7 @@ Their are 4 actions:
 
 
 
-it's use:
+i used and enjoy learning from:
 https://github.com/Rokinas14/tlou-part1-translation
 
 https://www.nexusmods.com/thelastofuspart1/mods/282
