@@ -24,7 +24,9 @@ https://www.nexusmods.com/thelastofuspart1/mods/282
 https://www.nexusmods.com/thelastofuspart1/mods/189
 
 ## Inject Command example:
-python inject.py --archive "D:\Games\The Last of Us - Part I\build\pc\main\core_pristine.psarc" --out "D:\Games\The Last of Us - Part I\build\pc\main\core_translated.psarc" --build-dir out  --font "fonts/DINPro-Medium.otf=DINPro-Medium.otf"
+python inject.py --archive "D:\Games\The Last of Us - Part I\build\pc\main\core.psarc" --out "D:\Games\The Last of Us - Part I\build\pc\main\core_translated.psarc" --build-dir out  --font "fonts/DINPro-Medium.otf=DINPro-Medium.otf" 
+
+**when done rename :core_translated.psarc to core.psarc**
 
 ## Example of the translate file:
 
