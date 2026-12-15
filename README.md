@@ -1,5 +1,5 @@
-# TLOU-part1 - On-Pc-with-Hebrew-subtiles
-TLOU On Pc with Hebrew subtiles - The Last Of Us In Hebrew 
+# TLOU-part1 - On-Pc-with-Hebrew-subtitles
+TLOU On Pc with Hebrew subtitles - The Last Of Us In Hebrew 
 
 ## There are four steps:
 1) translate to hebrew 64,000 rows , I used Google Sheets and AI 
