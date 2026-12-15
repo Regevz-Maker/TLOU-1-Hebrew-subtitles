@@ -7,7 +7,7 @@ TLOU On Pc with Hebrew subtiles - The Last Of Us In Hebrew
 3) add fonts for support hebrew (DINPro-Regular.otf, DINPro-Medium.otf)
 4) inject to the Game files
 
-![Description of the image](images/my-image.png)
+![Description of the image](hebrew_tlou.jpeg)
 
 ## I used and enjoy learning from:
 
