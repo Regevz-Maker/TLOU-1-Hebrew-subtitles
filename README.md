@@ -1,6 +1,7 @@
 # TLOU-part1 - On-Pc-with-Hebrew-subtiles
 TLOU On Pc with Hebrew subtiles - The Last Of Us In Hebrew 
-##Their are 4 actions:
+
+## Their are 4 actions:
 1) translate to hebrew 64,000 rows , I used Google Sheets and AI 
 2) flip the hebrew , i Used google sheet function (https://github.com/dugi-x/reverse-RTL-chars/)
 3) add fonts for support hebrew (DINPro-Regular.otf, DINPro-Medium.otf)
@@ -8,7 +9,7 @@ TLOU On Pc with Hebrew subtiles - The Last Of Us In Hebrew
 
 
 
-##i used and enjoy learning from:
+## I used and enjoy learning from:
 
 **Mohamed-Moslem-Allouch:The-Last-of-Us-Part-I-Arabic-Mod**
 https://github.com/Mohamed-Moslem-Allouch/The-Last-of-Us-Part-I-Arabic-Mod/
@@ -22,7 +23,7 @@ https://www.nexusmods.com/thelastofuspart1/mods/282
 **TLOU - CHINESE LANGUAGE FONTS MOD**
 https://www.nexusmods.com/thelastofuspart1/mods/189
 
-##example of the translate file:
+## Example of the translate file:
 
 id	                table	  english	                                                                        flip2
 0x00020925cf5eb4f6	common	Enable a HUD element that displays the current usage of your GPU (in_percent).	ביכר לעפה HUD ב יחכונה שומישה תא גיצמש-GPU ךלש (in_percent)/n
