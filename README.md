@@ -26,16 +26,27 @@ https://www.nexusmods.com/thelastofuspart1/mods/189
 ## Example of the translate file:
 
 id
+
 table
+
 english
+
 flip2
 
+
 0x00020925cf5eb4f6
+
 common
+
 Enable a HUD element that displays the current usage of your GPU (in_percent).
+
 ביכר לעפה HUD ב יחכונה שומישה תא גיצמש-GPU ךלש (in_percent)
 
+
 0x000bc69fbac13298
+
 common
+
 Upgrade melee weapons faster.
+
 רתוי רהמ הרגת יקשנ גורדש
