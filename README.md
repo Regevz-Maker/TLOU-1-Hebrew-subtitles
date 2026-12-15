@@ -9,18 +9,22 @@ TLOU On Pc with Hebrew subtiles - The Last Of Us In Hebrew
 
 ![Hebrew Subtitles on TLOU p1](hebrew_tlou.jpeg)
 
-## Credits Amd From What I used and enjoy learning from:
+## Credits And From What I used and enjoy learning from:
 
 **Mohamed-Moslem-Allouch:The-Last-of-Us-Part-I-Arabic-Mod**
+
 https://github.com/Mohamed-Moslem-Allouch/The-Last-of-Us-Part-I-Arabic-Mod/
 
 **The Last of Us Part I — translation toolkit**
+
 https://github.com/Rokinas14/tlou-part1-translation
 
 **Mod Loader for The Last of Us Part I**
+
 https://www.nexusmods.com/thelastofuspart1/mods/282
 
 **TLOU - CHINESE LANGUAGE FONTS MOD**
+
 https://www.nexusmods.com/thelastofuspart1/mods/189
 
 ## Inject Command example:
