@@ -7,7 +7,7 @@ TLOU On Pc with Hebrew subtiles - The Last Of Us In Hebrew
 3) add fonts for support hebrew (DINPro-Regular.otf, DINPro-Medium.otf)
 4) inject to the Game files
 
-![Description of the image](hebrew_tlou.jpeg)
+![Hebrew Subtitles on TLOU p1](hebrew_tlou.jpeg)
 
 ## I used and enjoy learning from:
 
@@ -27,6 +27,11 @@ https://www.nexusmods.com/thelastofuspart1/mods/189
 python inject.py --archive "D:\Games\The Last of Us - Part I\build\pc\main\core.psarc" --out "D:\Games\The Last of Us - Part I\build\pc\main\core_translated.psarc" --build-dir out  --font "fonts/DINPro-Medium.otf=DINPro-Medium.otf" 
 
 **when done rename :core_translated.psarc to core.psarc**
+
+## Some Problems Still here:
+1) the name of the speaker appear on the left
+2) if the text combine from some strings the order it's from the end to the start. (the game not support RTL)
+
 
 ## Example of the translate file:
 
