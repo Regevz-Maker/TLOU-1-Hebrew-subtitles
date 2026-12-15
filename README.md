@@ -9,6 +9,14 @@ Their are 4 actions:
 
 
 i used and enjoy learning from:
+**Mohamed-Moslem-Allouch:The-Last-of-Us-Part-I-Arabic-Mod**
+https://github.com/Mohamed-Moslem-Allouch/The-Last-of-Us-Part-I-Arabic-Mod/
+
+**The Last of Us Part I — translation toolkit**
 https://github.com/Rokinas14/tlou-part1-translation
 
+**Mod Loader for The Last of Us Part I**
 https://www.nexusmods.com/thelastofuspart1/mods/282
+
+**TLOU - CHINESE LANGUAGE FONTS MOD**
+https://www.nexusmods.com/thelastofuspart1/mods/189
